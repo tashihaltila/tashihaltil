@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية القرآن | تبرع</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+
+    <style>
+        .donate-hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../../assets/images/donation-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 120px 0;
+            text-align: center;
+        }
+        .donate-options {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: -50px;
+        }
+        .donate-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+            color: var(--text-dark);
+        }
+        .donate-card h3 { color: var(--primary-color); margin-bottom: 15px; }
+        .amount { font-size: 2rem; font-weight: bold; color: var(--secondary-color); display: block; margin: 10px 0; }
+        .bank-info {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: right;
+            border-right: 4px solid var(--primary-color);
+        }
+        .bank-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .bank-row:last-child { border: none; }
+    </style>
+</head>
+<body>
+
+    <div class="fixed-bg"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="../../index.html" class="logo">
+                <img src="../../assets/images/logo.png" alt="شعار الأكاديمية" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                <span style="display:none; font-weight:bold; font-size:1.5rem; color:var(--primary-color)">الأكاديمية</span>
+            </a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="../../index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="programs.html">المسارات</a></li>
+                    <li><a href="donate.html" class="active">تبرع الآن</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="../auth/login.html" class="btn-outline">دخول</a>
+                <a href="../auth/register.html" class="btn-solid">تسجيل جديد</a>
+            </div>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="donate-hero">
+        <div class="container">
+            <h1>ساهم في تعليم القرآن</h1>
+            <p style="font-size: 1.2rem;">"خَيرُكُم من تعلَّمَ القرآنَ وعلَّمَهُ"</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="donate-options">
+                
+                <!-- كفالة طالب -->
+                <div class="donate-card">
+                    <i class="fas fa-user-graduate" style="font-size: 3rem; color: #ddd; margin-bottom: 10px;"></i>
+                    <h3>كفالة طالب علم</h3>
+                    <p>ساهم في تغطية تكاليف دراسة طالب غير قادر مادياً.</p>
+                    <span class="amount">50$ / شهرياً</span>
+                    <button class="btn-outline" onclick="alert('شكراً لنيتكم الطيبة! يرجى التحويل على الحساب البنكي وإرسال الإيصال.')">تبرع الآن</button>
+                </div>
+
+                <!-- كفالة معلم -->
+                <div class="donate-card">
+                    <i class="fas fa-chalkboard-teacher" style="font-size: 3rem; color: #ddd; margin-bottom: 10px;"></i>
+                    <h3>كفالة حلقة قرآنية</h3>
+                    <p>اكفل راتب معلم ومشرف لحلقة كاملة لمدة شهر.</p>
+                    <span class="amount">200$ / شهرياً</span>
+                    <button class="btn-solid" onclick="alert('شكراً لنيتكم الطيبة! يرجى التحويل على الحساب البنكي وإرسال الإيصال.')">تبرع الآن</button>
+                </div>
+
+                <!-- صدقة جارية -->
+                <div class="donate-card">
+                    <i class="fas fa-hand-holding-heart" style="font-size: 3rem; color: #ddd; margin-bottom: 10px;"></i>
+                    <h3>دعم عام (صدقة)</h3>
+                    <p>دعم المصاريف التشغيلية وتطوير المنصة.</p>
+                    <span class="amount">مفتوح</span>
+                    <button class="btn-outline" onclick="alert('شكراً لنيتكم الطيبة! يرجى التحويل على الحساب البنكي وإرسال الإيصال.')">تبرع الآن</button>
+                </div>
+            </div>
+
+            <div style="max-width: 600px; margin: 60px auto;">
+                <h3 style="text-align: center; color: var(--primary-color); margin-bottom: 20px;">بيانات التحويل البنكي</h3>
+                <div class="bank-info">
+                    <div class="bank-row">
+                        <span>اسم البنك:</span>
+                        <strong>بنك القرآن الدولي</strong>
+                    </div>
+                    <div class="bank-row">
+                        <span>اسم الحساب:</span>
+                        <strong>مشروع الأكاديمية التعليمي</strong>
+                    </div>
+                    <div class="bank-row">
+                        <span>رقم الحساب (IBAN):</span>
+                        <strong dir="ltr">SA00 0000 0000 0000 0000 00</strong>
+                    </div>
+                    <div class="bank-row">
+                        <span>سويفت كود:</span>
+                        <strong>QURANBKSA</strong>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 20px; color: #777;">بعد التحويل، يرجى إرسال صورة الإيصال عبر الواتساب لتأكيد التبرع.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 - مشروع الأكاديمية</p>
+        </div>
+    </footer>
+
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة المعلم | الرئيسية</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- ملفات التنسيق (لاحظ استخدام teacher-panel.css) -->
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/teacher-panel.css">
+</head>
+<body class="teacher-mode">
+
+    <div class="dashboard-layout">
+        <!-- القائمة الجانبية (لون داكن للمعلم) -->
+        <aside class="sidebar teacher-sidebar">
+            <div class="user-info">
+                <div class="user-avatar" style="background: #334155; color: #fff;">
+                    <i class="fas fa-chalkboard-teacher" style="font-size: 2rem;"></i>
+                </div>
+                <h3 id="teacher-name-display">فضيلة الشيخ</h3>
+                <span class="status-badge status-active" style="margin-top: 10px; display: inline-block;">متصل الآن</span>
+            </div>
+            
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html" class="active"><i class="fas fa-home"></i> لوحة المعلومات</a></li>
+                <li><a href="students-manage.html"><i class="fas fa-users"></i> إدارة الطلاب</a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> جدول الحلقات</a></li>
+                <li style="margin-top: 50px;">
+                    <a href="#" id="logout-btn" style="color: #fca5a5;"><i class="fas fa-sign-out-alt"></i> تسجيل خروج</a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <header style="margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1 style="color: var(--teacher-primary);">لوحة التحكم</h1>
+                    <p style="color: #64748b;">أهلاً بك يا شيخنا، جزاك الله خيراً على جهودك.</p>
+                </div>
+                <!-- زر سريع لنسخ رابط الميت -->
+                <button class="btn-outline" onclick="alert('تم نسخ رابط حلقتك!')" style="background: white;">
+                    <i class="fas fa-link"></i> نسخ رابط الحلقة
+                </button>
+            </header>
+
+            <!-- بطاقات الإحصائيات -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h4>إجمالي الطلاب</h4>
+                    <div class="number">0</div>
+                    <small>طالب مسجل معك</small>
+                </div>
+                <div class="stat-card">
+                    <h4>حلقات اليوم</h4>
+                    <div class="number">0</div>
+                    <small>حلقة مجدولة</small>
+                </div>
+                <div class="stat-card">
+                    <h4>تقييم الطلاب</h4>
+                    <div class="number" style="color: gold;">4.9</div>
+                    <small>ممتاز</small>
+                </div>
+            </div>
+
+            <!-- قسم التنبيهات أو المهام -->
+            <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                <h3 style="color: var(--teacher-primary); margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+                    <i class="fas fa-bell"></i> آخر التنبيهات
+                </h3>
+                <ul style="color: #475569;">
+                    <li style="margin-bottom: 10px;"><i class="fas fa-info-circle" style="color: var(--teacher-accent); margin-left: 10px;"></i> يرجى رصد درجات الطالب محمد أحمد لشهر أكتوبر.</li>
+                    <li style="margin-bottom: 10px;"><i class="fas fa-check-circle" style="color: green; margin-left: 10px;"></i> تم تأكيد موعد حلقتك القادمة يوم السبت.</li>
+                </ul>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- استدعاء ملف المنطق الخاص بالمعلم -->
+    <script type="module" src="../../js/teacher-logic.js"></script>
+</body>
+</html>

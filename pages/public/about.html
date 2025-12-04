@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية القرآن | من نحن</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- ملفات الـ CSS (لاحظ الرجوع للخلف خطوتين ../../) -->
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+
+    <!-- تنسيقات خاصة بسيطة لهذه الصفحة -->
+    <style>
+        .about-header {
+            background: linear-gradient(rgba(15, 81, 50, 0.9), rgba(15, 81, 50, 0.8)), url('../../assets/images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 100px 0 60px;
+            text-align: center;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .value-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+        }
+        .value-card:hover { transform: translateY(-5px); }
+        .value-card i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fixed-bg"></div>
+
+    <!-- الهيدر -->
+    <header class="main-header">
+        <div class="container">
+            <a href="../../index.html" class="logo">
+                <img src="../../assets/images/logo.png" alt="شعار الأكاديمية" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                <span style="display:none; font-weight:bold; font-size:1.5rem; color:var(--primary-color)">الأكاديمية</span>
+            </a>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="../../index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">من نحن</a></li>
+                    <li><a href="programs.html">المسارات</a></li>
+                    <li><a href="donate.html" class="btn-donate">تبرع الآن</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth-buttons">
+                <a href="../auth/login.html" class="btn-outline">دخول</a>
+                <a href="../auth/register.html" class="btn-solid">تسجيل جديد</a>
+            </div>
+
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- عنوان الصفحة -->
+    <section class="about-header">
+        <div class="container">
+            <h1>من نحن</h1>
+            <p>تعرف على رسالتنا ورؤيتنا في خدمة كتاب الله</p>
+        </div>
+    </section>
+
+    <!-- المحتوى الرئيسي -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="about-content" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 class="section-title">رسالتنا</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 50px; color: #555;">
+                    نسعى لتقديم تعليم قرآني متميز يجمع بين الأصالة والمعاصرة، باستخدام أحدث التقنيات لربط الطلاب بالمعلمين المتقنين حول العالم، لبناء جيل قرآني فريد.
+                </p>
+
+                <h2 class="section-title">قيمنا</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <i class="fas fa-quran"></i>
+                        <h3>الإتقان</h3>
+                        <p>نلتزم بأعلى معايير الجودة في تعليم التلاوة والحفظ.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-users"></i>
+                        <h3>الأمانة</h3>
+                        <p>نختار معلمين ثقات مؤتمنين على عقول وأوقات طلابنا.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>الابتكار</h3>
+                        <p>تطويع التقنية لتسهيل عملية التعلم عن بعد.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 - مشروع الأكاديمية</p>
+        </div>
+    </footer>
+
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

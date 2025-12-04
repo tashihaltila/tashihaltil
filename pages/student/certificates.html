@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الطالب | الشهادات</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/student-panel.css">
+</head>
+<body class="student-mode">
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="user-info">
+                <div class="user-avatar"><i class="fas fa-user" style="font-size: 2rem;"></i></div>
+                <h3 id="student-name-display">الطالب</h3>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="classroom.html"><i class="fas fa-video"></i> غرفة الحلقة</a></li>
+                <li><a href="certificates.html" class="active"><i class="fas fa-certificate"></i> الشهادات</a></li>
+                <li style="margin-top: 50px;"><a href="#" id="logout-btn" style="color: #dc3545;"><i class="fas fa-sign-out-alt"></i> تسجيل خروج</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h2 style="margin-bottom: 30px; color: var(--primary-color);">سجل الإنجازات والشهادات</h2>
+
+            <!-- حالة فارغة (Empty State) -->
+            <div id="empty-certs" style="text-align: center; padding: 50px; background: white; border-radius: 10px;">
+                <img src="https://cdn-icons-png.flaticon.com/512/744/744922.png" alt="No Certificates" style="width: 100px; opacity: 0.5; margin-bottom: 20px;">
+                <h3 style="color: #888;">لا توجد شهادات حالياً</h3>
+                <p style="color: #aaa;">استمر في الحفظ والمراجعة لتحصل على شهادتك الأولى قريباً بإذن الله.</p>
+            </div>
+
+            <!-- شبكة الشهادات (يمكن تفعيلها لاحقاً بالجافاسكريبت) -->
+            <div class="certs-grid" style="display: none; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px;">
+                <!-- مثال لشهادة -->
+                <div style="background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+                    <i class="fas fa-award" style="font-size: 3rem; color: gold; margin-bottom: 15px;"></i>
+                    <h4>شهادة إتمام جزء عم</h4>
+                    <p style="font-size: 0.8rem; color: #666; margin-bottom: 15px;">تاريخ الإصدار: 2024/1/1</p>
+                    <button class="btn-outline" style="font-size: 0.8rem;">تحميل PDF <i class="fas fa-download"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/student-logic.js"></script>
+</body>
+</html>

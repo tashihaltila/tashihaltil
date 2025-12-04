@@ -1,0 +1,101 @@
+/* student-panel.css
+    ألوان مريحة (Light Blues/Greens)، تركيز على المحتوى (Dashboard, Classroom).
+*/
+
+:root {
+    --student-primary: #2c7da0; /* أزرق هادئ */
+    --student-bg: #f0f4f8;      /* خلفية رمادية مزرقة فاتحة */
+    --sidebar-width: 250px;
+}
+
+body.student-mode {
+    background-color: var(--student-bg);
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* القائمة الجانبية (Sidebar) */
+.sidebar {
+    width: var(--sidebar-width);
+    background: var(--white);
+    padding: 20px;
+    border-left: 1px solid #ddd;
+    position: fixed;
+    height: 100%;
+    right: 0;
+    top: 0;
+}
+
+.sidebar .user-info {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.sidebar .user-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #eee;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--student-primary);
+}
+
+.sidebar-menu li {
+    margin-bottom: 10px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    color: var(--text-light);
+    transition: var(--transition);
+}
+
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background: #e3f2fd;
+    color: var(--student-primary);
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    margin-right: var(--sidebar-width); /* إزاحة لترك مكان للسايدبار */
+    width: calc(100% - var(--sidebar-width));
+    padding: 30px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    border-right: 4px solid var(--student-primary);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.stat-card h4 {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.stat-card .number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--student-primary);
+}

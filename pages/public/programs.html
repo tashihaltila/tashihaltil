@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية القرآن | المسارات التعليمية</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/home.css"> <!-- نستفيد من تنسيق الكروت الموجود هنا -->
+    <link rel="stylesheet" href="../../css/responsive.css">
+
+    <style>
+        .programs-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .course-details {
+            padding: 15px;
+            background: #f9f9f9;
+            margin-top: 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            text-align: right;
+        }
+        .course-details li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        .course-details i {
+            color: var(--secondary-color);
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fixed-bg"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="../../index.html" class="logo">
+                <img src="../../assets/images/logo.png" alt="شعار الأكاديمية" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                <span style="display:none; font-weight:bold; font-size:1.5rem; color:var(--primary-color)">الأكاديمية</span>
+            </a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="../../index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="programs.html" class="active">المسارات</a></li>
+                    <li><a href="donate.html" class="btn-donate">تبرع الآن</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="../auth/login.html" class="btn-outline">دخول</a>
+                <a href="../auth/register.html" class="btn-solid">تسجيل جديد</a>
+            </div>
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="programs-header">
+        <div class="container">
+            <h1>المسارات والبرامج التعليمية</h1>
+            <p>اختر المسار المناسب لك أو لأطفالك وابدأ الرحلة</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="programs-grid">
+                
+                <!-- مسار 1 -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="../../assets/images/programs/kids-course.jpg" alt="أطفال" onerror="this.src='https://placehold.co/800x600/eee/333?text=Kids'">
+                    </div>
+                    <div class="card-content">
+                        <h3>براعم القرآن</h3>
+                        <p>منهج تفاعلي مخصص للأطفال من سن 5 إلى 12 سنة.</p>
+                        <ul class="course-details">
+                            <li><i class="fas fa-check-circle"></i> تلقين الفاتحة وقصار السور</li>
+                            <li><i class="fas fa-check-circle"></i> قصص الأنبياء وآداب إسلامية</li>
+                            <li><i class="fas fa-clock"></i> حلقتان أسبوعياً</li>
+                        </ul>
+                        <br>
+                        <a href="../auth/register.html" class="btn-solid" style="width:100%; display:block; text-align:center;">سجل الآن</a>
+                    </div>
+                </div>
+
+                <!-- مسار 2 -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="../../assets/images/programs/ijaza-course.jpg" alt="إجازة" onerror="this.src='https://placehold.co/800x600/eee/333?text=Ijaza'">
+                    </div>
+                    <div class="card-content">
+                        <h3>الإجازة والإسناد</h3>
+                        <p>للحفاظ المتقنين الراغبين في اتصال السند بالنبي ﷺ.</p>
+                        <ul class="course-details">
+                            <li><i class="fas fa-check-circle"></i> عرض القرآن كاملاً غيباً</li>
+                            <li><i class="fas fa-check-circle"></i> دراسة منظومات التجويد</li>
+                            <li><i class="fas fa-clock"></i> لقاءات فردية خاصة</li>
+                        </ul>
+                        <br>
+                        <a href="../auth/register.html" class="btn-solid" style="width:100%; display:block; text-align:center;">سجل الآن</a>
+                    </div>
+                </div>
+
+                <!-- مسار 3 -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="../../assets/images/programs/women-course.jpg" alt="نساء" onerror="this.src='https://placehold.co/800x600/eee/333?text=Women'">
+                    </div>
+                    <div class="card-content">
+                        <h3>تصحيح التلاوة للنساء</h3>
+                        <p>بيئة آمنة وخاصة للنساء مع معلمات مجازات.</p>
+                        <ul class="course-details">
+                            <li><i class="fas fa-check-circle"></i> تصحيح مخارج الحروف</li>
+                            <li><i class="fas fa-check-circle"></i> شرح أحكام التجويد نظرياً وعملياً</li>
+                            <li><i class="fas fa-clock"></i> مواعيد صباحية ومسائية</li>
+                        </ul>
+                        <br>
+                        <a href="../auth/register.html" class="btn-solid" style="width:100%; display:block; text-align:center;">سجل الآن</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 - مشروع الأكاديمية</p>
+        </div>
+    </footer>
+
+    <script type="module" src="../../js/app.js"></script>
+</body>
+</html>

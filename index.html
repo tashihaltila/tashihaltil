@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية القرآن | الرئيسية</title>
+    
+    <!-- الخطوط (Google Fonts: Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- ملفات الـ CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- الخلفية الثابتة للموقع -->
+    <div class="fixed-bg"></div>
+
+    <!-- الهيدر (القائمة العلوية) -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="شعار الأكاديمية" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                <span style="display:none; font-weight:bold; font-size:1.5rem; color:var(--primary-color)">الأكاديمية</span>
+            </a>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="pages/public/about.html">من نحن</a></li>
+                    <li><a href="pages/public/programs.html">المسارات</a></li>
+                    <li><a href="pages/public/donate.html" class="btn-donate">تبرع الآن</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth-buttons">
+                <a href="pages/auth/login.html" class="btn-outline">دخول</a>
+                <a href="pages/auth/register.html" class="btn-solid">تسجيل جديد</a>
+            </div>
+
+            <div class="hamburger-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم البانر الرئيسي (Hero) -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>رتل وارتقِ في رحاب القرآن</h1>
+            <p>منصة تعليمية متكاملة لتعليم القرآن الكريم وعلومه بأسلوب عصري وميسر.</p>
+            <div class="hero-btns">
+                <a href="pages/auth/register.html" class="btn-main">ابدأ رحلتك مجاناً</a>
+                <a href="#programs" class="btn-secondary">استكشف المسارات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المسارات التعليمية -->
+    <section id="programs" class="programs-section section-padding">
+        <div class="container">
+            <h2 class="section-title">المسارات التعليمية</h2>
+            <div class="programs-grid">
+                <!-- كارت مسار الأطفال -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="assets/images/programs/kids-course.jpg" alt="أطفال" onerror="this.src='https://placehold.co/800x600/eee/333?text=Kids'">
+                    </div>
+                    <div class="card-content">
+                        <h3>براعم القرآن</h3>
+                        <p>منهج مخصص للأطفال بأسلوب تفاعلي وممتع.</p>
+                        <a href="#" class="card-link">التفاصيل <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <!-- كارت مسار الإجازة -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="assets/images/programs/ijaza-course.jpg" alt="إجازة" onerror="this.src='https://placehold.co/800x600/eee/333?text=Ijaza'">
+                    </div>
+                    <div class="card-content">
+                        <h3>الإجازة والإسناد</h3>
+                        <p>للمتقنين الراغبين في الحصول على السند المتصل.</p>
+                        <a href="#" class="card-link">التفاصيل <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <!-- كارت مسار النساء -->
+                <div class="program-card">
+                    <div class="card-img">
+                        <img src="assets/images/programs/women-course.jpg" alt="نساء" onerror="this.src='https://placehold.co/800x600/eee/333?text=Women'">
+                    </div>
+                    <div class="card-content">
+                        <h3>النساء</h3>
+                        <p>حلقات خاصة بالنساء بإشراف معلمات مجازات.</p>
+                        <a href="#" class="card-link">التفاصيل <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2024 - مشروع الأكاديمية</p>
+        </div>
+    </footer>
+
+    <!-- ملفات الجافاسكريبت (تم إضافة type="module" هنا لتعمل الملفات معاً) -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

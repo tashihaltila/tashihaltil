@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية القرآن | حساب جديد</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/main.css">
+    
+    <style>
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(15, 81, 50, 0.8), rgba(15, 81, 50, 0.8)), url('../../assets/images/hero-bg.jpg');
+            background-size: cover;
+            padding: 20px;
+        }
+        .auth-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .auth-box h2 { color: var(--primary-color); margin-bottom: 20px; }
+        .input-group { margin-bottom: 15px; text-align: right; }
+        .input-group label { display: block; margin-bottom: 5px; color: #666; }
+        .input-group input, .input-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        .error-msg {
+            color: #dc3545;
+            background: #ffe6e6;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            display: none;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <a href="../../index.html">
+                <img src="../../assets/images/logo.png" alt="Logo" style="height: 50px; margin-bottom: 20px;">
+            </a>
+            <h2>إنشاء حساب جديد</h2>
+            
+            <div id="error-display" class="error-msg"></div>
+
+            <form id="register-form">
+                <div class="input-group">
+                    <label>الاسم الثلاثي</label>
+                    <input type="text" id="fullname" required placeholder="مثال: محمد أحمد علي">
+                </div>
+                <div class="input-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" id="email" required placeholder="example@email.com">
+                </div>
+                <div class="input-group">
+                    <label>نوع الحساب</label>
+                    <select id="role">
+                        <option value="student">طالب</option>
+                        <option value="teacher">معلم (يتطلب موافقة)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" id="password" required placeholder="********">
+                </div>
+                <button type="submit" class="btn-solid" style="width: 100%;">تسجيل</button>
+            </form>
+
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                لديك حساب بالفعل؟ <a href="login.html" style="color: var(--secondary-color); font-weight: bold;">سجل الدخول</a>
+            </p>
+        </div>
+    </div>
+
+    <script type="module">
+        import { registerUser } from '../../js/auth.js';
+
+        const registerForm = document.getElementById('register-form');
+        const errorDisplay = document.getElementById('error-display');
+
+        registerForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            errorDisplay.style.display = 'none';
+            
+            const name = document.getElementById('fullname').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const role = document.getElementById('role').value;
+
+            const btn = registerForm.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'جاري الإنشاء...';
+            btn.disabled = true;
+
+            const result = await registerUser(email, password, name, role);
+
+            if (result.success) {
+                // توجيه المستخدم حسب نوعه
+                if (role === 'teacher') {
+                    window.location.href = '../teacher/dashboard.html';
+                } else {
+                    window.location.href = '../student/dashboard.html';
+                }
+            } else {
+                errorDisplay.textContent = result.message;
+                errorDisplay.style.display = 'block';
+                btn.innerText = originalText;
+                btn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
